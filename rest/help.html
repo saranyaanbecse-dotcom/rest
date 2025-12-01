@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Help</title>
+    <style>
+         * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    
+}
+body{
+    background-color: #F5EBDD;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color:#B89C65;
+    color: white;
+    padding: 10px 20px;
+}
+
+.logo {
+    color: white;
+    text-decoration: none;
+    font-size: 1.5rem;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+       
+}
+
+.nav-links li a {
+    color: white;
+    text-decoration: none;
+    padding: 10px 15px;
+    display: block;
+    display: flex;
+    font-size: 1.5rem;
+    margin-left: 100px;
+
+ 
+}
+
+.nav-links li a:hover {
+    color:black;
+}
+.nav-links li a.active{
+    color:black
+}
+.hamburger {
+    display: none; /* Hide hamburger on large screens */
+    background: none;
+    border: none;
+    color: white;
+    font-size: 1.5rem;
+    cursor: pointer;
+}
+
+.nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color:rgb(219, 200, 207);
+    color: white;
+    padding: 10px 20px;
+}
+@media screen and (max-width: 768px) {
+    .nav-links {
+        display: none; /* Hide menu by default on small screens */
+        flex-direction: column;
+        width: 100%;
+        position: absolute;
+        top: 60px; /* Adjust based on navbar height */
+        left: 0;
+        background-color: #444;
+    }
+    
+    .nav-links.active {
+        display: flex; /* Show menu when 'active' class is added by JS */
+    }
+
+    .nav-links li a {
+        padding: 15px;
+        text-align: center;
+    }
+
+    .hamburger {
+        display: block; /* Show hamburger on small screens */
+    }
+}
+b{
+    color:black;
+}
+/* From Uiverse.io by alexruix */ 
+.group {
+  display: flex;
+  line-height: 28px;
+  align-items: center;
+  position: relative;
+  width: 550px;
+  margin-right: 150px;
+  border: 2px solid transparent;
+  border-radius: 10px;
+}
+
+.input {
+  height: 40px;
+  line-height: 28px;
+  padding: 0 1rem;
+  width: 100%;
+  padding-left: 2.5rem;
+  border: 2px solid transparent;
+  border-radius: 10px;
+
+  background-color: white;
+  color: #0d0c22;
+  box-shadow: 0 0 5px  #f5f5f5eb;
+  transition: .3s ease;
+}
+
+.input::placeholder {
+  color: #777;
+}
+
+.icon {
+  position: absolute;
+  left: 1rem;
+ 
+  width: 1rem;
+  height: 1rem;
+}
+.my-div h1{
+    text-align: center;
+}
+
+.hero {
+	background-color: #000000;
+	background-image:url('help.png');
+  background-position: center;
+	background-size: cover;
+	color: #ffffff;
+	padding: 1em;
+	text-align: center;
+    justify-content: center;
+    align-items: center;
+    height:300px;
+}
+.my-div{
+    display: flex;
+    flex-direction: row;
+}
+
+.footer {
+  position: absolute;
+  top: 140%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  max-width: 1280px;
+  width: 150%;
+  background:#B89C65;
+  border-radius: 6px;
+ 
+}
+.footer .footer-row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 3.5rem;
+  padding: 60px;
+}
+.footer-row .footer-col h3 {
+  color: #fff;
+  font-size: 1.2rem;
+  font-weight: 400;
+}
+.footer-col .links {
+  margin-top: 20px;
+}
+.footer-col .links li {
+  list-style: none;
+  margin-bottom: 10px;
+}
+.footer-col .links li a {
+  text-decoration: none;
+  color: #fff;
+}
+.footer-col .links li a:hover {
+  color: #fff;
+}
+.footer-col p {
+  margin: 20px 0;
+  color: #fff;
+  max-width: 300px;
+}
+.footer-col form {
+  display: flex;
+  gap: 5px;
+}
+.footer-col input {
+  height: 40px;
+  border-radius: 6px;
+  background: none;
+  width: 100%;
+  outline: none;
+  border: 1px solid #7489C6 ;
+  caret-color: #fff;
+  color: #fff;
+  padding-left: 10px;
+}
+.footer-col input::placeholder {
+  color: #ccc;
+}
+ .footer-col form button {
+  background: #fff;
+  outline: none;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: 0.2s ease;
+}
+.footer-col form button:hover {
+  background: #cecccc;
+}
+.footer-col .icons {
+
+  
+  cursor: pointer;
+  text-align: end;
+}
+.footer-col .icons i {
+  color: #fff;
+}
+.footer-col .icons i:hover  {
+  color: #fff;
+}
+@media (max-width: 768px) {
+  .footer {
+    position: relative;
+    bottom: 0;
+    left: 0;
+    transform: none;
+    width: 100%;
+    border-radius: 0;
+  }
+  .footer .footer-row {
+    padding: 20px;
+    gap: 1rem;
+  }
+  .footer-col form {
+    display: block;
+  }
+  .footer-col form :where(input, button) {
+    width: 100%;
+  }
+  .footer-col form button {
+    margin: 10px 0 0 0;
+  }
+}
+@media (max-width: 1024px) {
+  .footer {
+    position: relative;
+    bottom: 0;
+    left: 0;
+    transform: none;
+    width: 100%;
+    border-radius: 0;
+  }
+  .footer .footer-row {
+    padding: 20px;
+    gap: 1rem;
+  }
+  .footer-col form {
+    display: block;
+  }
+  .footer-col form :where(input, button) {
+    width: 100%;
+  }
+  .footer-col form button {
+    margin: 10px 0 0 0;
+  }
+}
+
+.foot{
+  position: absolute;
+  top: 190%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  max-width: 1280px;
+  width: 150%;
+  background:#252422;
+  border-radius: 6px;
+  color:#fff;
+  height: 180px;
+}
+    </style>
+</head>
+<body>
+     <header>
+        <nav class="navbar">
+           
+            <ul class="nav-links" id="navMenu">
+                <li><a href="Home.html">Home</a></li>
+                <li><a href="reservation.html">Reservation</a></li>
+                <li><a href="Blog.html">Blog</a></li>
+                <li><a href="Aboutus.html">About Us</a></li>
+                 <li><a href="contact.html">Contact Us</a></li>
+                  <li><a href="Help.html">Help</a></li>
+
+            </ul>
+            <button class="hamburger" id="hamburger-btn" aria-expanded="false">
+                ☰ <!-- Hamburger icon -->
+            </button>
+        </nav>
+        <nav class="nav">
+            <div class="logo">
+                <h3 style="color:#B89C65">Book<b>mytable</b></h3>
+                <p style="font-size: 1rem;">Never wait for your meal</p>
+            </div>
+            <div class="group">
+    
+    <input placeholder="Search" type="search" class="input">
+    <svg class="icon" aria-hidden="true" viewBox="0 0 24 24">
+        <g>
+            <path d="M21.53 20.47l-3.66-3.66C19.195 15.24 20 13.214 20 11c0-4.97-4.03-9-9-9s-9 4.03-9 9 4.03 9 9 9c2.215 0 4.24-.804 5.808-2.13l3.66 3.66c.147.146.34.22.53.22s.385-.073.53-.22c.295-.293.295-.767.002-1.06zM3.5 11c0-4.135 3.365-7.5 7.5-7.5s7.5 3.365 7.5 7.5-3.365 7.5-7.5 7.5-7.5-3.365-7.5-7.5z"></path>
+        </g>
+    </svg>
+</div>
+<div class="my-div">
+<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="#B89C65" class="bi bi-bell" viewBox="0 0 16 16">
+  <path d="M8 16a2 2 0 0 0 2-2H6a2 2 0 0 0 2 2M8 1.918l-.797.161A4 4 0 0 0 4 6c0 .628-.134 2.197-.459 3.742-.16.767-.376 1.566-.663 2.258h10.244c-.287-.692-.502-1.49-.663-2.258C12.134 8.197 12 6.628 12 6a4 4 0 0 0-3.203-3.92zM14.22 12c.223.447.481.801.78 1H1c.299-.199.557-.553.78-1C2.68 10.2 3 6.88 3 6c0-2.42 1.72-4.44 4.005-4.901a1 1 0 1 1 1.99 0A5 5 0 0 1 13 6c0 .88.32 4.2 1.22 6"/>
+</svg><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="#B89C65" class="bi bi-headset" viewBox="0 0 16 16">
+  <path d="M8 1a5 5 0 0 0-5 5v1h1a1 1 0 0 1 1 1v3a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a6 6 0 1 1 12 0v6a2.5 2.5 0 0 1-2.5 2.5H9.366a1 1 0 0 1-.866.5h-1a1 1 0 1 1 0-2h1a1 1 0 0 1 .866.5H11.5A1.5 1.5 0 0 0 13 12h-1a1 1 0 0 1-1-1V8a1 1 0 0 1 1-1h1V6a5 5 0 0 0-5-5"/>
+</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="#B89C65" class="bi bi-heart" viewBox="0 0 16 16">
+  <path d="m8 2.748-.717-.737C5.6.281 2.514.878 1.4 3.053c-.523 1.023-.641 2.5.314 4.385.92 1.815 2.834 3.989 6.286 6.357 3.452-2.368 5.365-4.542 6.286-6.357.955-1.886.838-3.362.314-4.385C13.486.878 10.4.28 8.717 2.01zM8 15C-7.333 4.868 3.279-3.04 7.824 1.143q.09.083.176.171a3 3 0 0 1 .176-.17C12.72-3.042 23.333 4.867 8 15"/>
+</svg>
+
+<img src="Photo by Dani.png" width="50px">
+</div>
+        </nav>
+          </header>
+          
+          <h1 style="text-align: center;">Need Help</h1><br><br><br>
+          <p style="font-size: 24px; margin-left: 30px;">We're here to help you with bookings, information,payments, or anything related to your Table Reservation experience. Reach out to us via phone, email, or chat- our support team is ready to assist you and make your food smooth and enjoyable.</p><br><br>
+         
+          
+          <div class="hero">
+
+          </div>
+          <div class="my-div">
+            
+          </div>
+          <section class="footer">
+      <div class="footer-row">
+        <div class="footer-col">
+          <h3>Company</h3>
+          <ul class="links">
+          
+            <li><a href="#">About Us</a></li>
+            <li><a href="#">Contact Us</a></li>
+            <li><a href="#">Customer Reviews</a></li>
+            <li><a href="#">Add your Restaurent</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3>Policy Info</h3>
+          <ul class="links">
+            <li><a href="#">Terms and Conditions</a></li>
+            <li><a href="#">Cookies Policy</a></li>
+            <li><a href="#">Cancellation policy</a></li>
+            <li><a href="#">Privacy policy</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3>Cities</h3>
+          <ul class="links">
+            <li><a href="#">Chennai</a></li>
+            <li><a href="#">Bangolore</a></li>
+            <li><a href="#">Hyderabad</a></li>
+            <li><a href="#">Mumbai</a></li>
+          
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3>Help</h3>
+          <ul class="links" style="color:#fff">
+            <li>Booking Status</li>
+            <li>Add Restaurents</li>
+          
+          </ul>
+        </div>
+        <div style="color:#fff">
+      ___________________________________________________________________________________________________________________________________________________
+     <div class="footer-row">
+     <div class="footer-col">
+        
+          <ul class="links">
+            <li>Restaurent in Chennai</li>
+            <li>Restaurent in Pune</li>
+          
+          </ul></div>
+        
+         <div class="footer-col">
+          
+          <ul class="links">
+            <li>Restaurent in Bangalore</li>
+            <li>Restaurent in Kolkatta</li>
+          
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          
+          <ul class="links">
+            <li>Restaurent in Hyderabad</li>
+            <li>Restaurent in Mumbai</li>
+          
+          </ul>
+        </div>
+       
+     </div>  
+     
+     
+    
+      
+    </div>
+    </div>
+    </div>
+    </section>
+    <section class="foot">
+      <div class="foot-col">
+        <p style="text-align: center; margin-top: 30px;font-size: 24px;">&copy;2025 Book My Table.Co.in. All Rights Reserved.</p>
+     <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="black" style="margin-left:1030px;" class="bi bi-telephone-fill" viewBox="0 0 16 16">
+  <path fill-rule="evenodd" d="M1.885.511a1.745 1.745 0 0 1 2.61.163L6.29 2.98c.329.423.445.974.315 1.494l-.547 2.19a.68.68 0 0 0 .178.643l2.457 2.457a.68.68 0 0 0 .644.178l2.189-.547a1.75 1.75 0 0 1 1.494.315l2.306 1.794c.829.645.905 1.87.163 2.611l-1.034 1.034c-.74.74-1.846 1.065-2.877.702a18.6 18.6 0 0 1-7.01-4.42 18.6 18.6 0 0 1-4.42-7.009c-.362-1.03-.037-2.137.703-2.877z"/>
+</svg><p style="margin-left: 1060px;margin-bottom: 120px;">(123)8940-985498</p>
+
+      </div>
+    </section>
+</body>
+</html>
